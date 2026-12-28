@@ -1,0 +1,8 @@
+{
+  "display_name": "NPC Build-up",
+  "loading_order": 10,
+  "js": "index.js",
+  "author": "you",
+  "version": "4.0.0",
+  "generate_interceptor": "npcBuildupInterceptor"
+}
